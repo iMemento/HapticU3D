@@ -1,4 +1,7 @@
 # HapticU3D
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Generate haptic feedback on iOS devices (UIFeedbackGenerator) in your U3D games
 
 ## Requirements
